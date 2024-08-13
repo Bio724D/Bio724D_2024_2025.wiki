@@ -14,7 +14,7 @@
 
 The course has two **required** meeting times each week:
 
-* Tue 3:05pm - 5:45pm in BioSci 154 -- Lecture and hands-on
+* Tue 3:05pm - 5:35pm in BioSci 154 -- Lecture and hands-on
 * Thurs 12:00 - 1:00pm in BioSci 248 ("Cogitron") -- Brown bag lunch discussion
 
 
