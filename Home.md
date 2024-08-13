@@ -38,8 +38,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 06: Functions and control flow]]
 * [[Class Session 21: Version control with git]]
 * [[Class Session 07: In class data wrangling project]]
-
-
+* [[Class Session 18: Introduction to SQL]]
+* [[Class Session 19: More on SQL]]
 
 
 #### Spring 2025
@@ -55,8 +55,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 15: Numpy and Matplotlib]]
 * [[Class Session 16: Pandas]]
 * [[Class Session 17: More Pandas and Seaborn]]
-* [[Class Session 18: Introduction to SQL]]
-* [[Class Session 19: More on SQL]]
+
 
 
 ##### Final Project
