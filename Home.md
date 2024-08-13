@@ -30,14 +30,15 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 00: Prior to the first class session]]
 * [[Class Session 01: Course Overview and Getting Started with R]]
 * [[Class Session 02: Data import, data types, and data structures in R]]
-* [[Class Session 03: Introduction to the Tidyverse]]
 * [[Class Session 04: Introduction to ggplot2]]
+* [[Class Session 03: Introduction to the Tidyverse]]
+
 * [[Class Session 05: Data wrangling]]
 * [[Class Session 06: Functions and control flow]]
+* [[Class Session 21: Version control with git]]
 * [[Class Session 07: In class data wrangling project]]
 
-* [[Class Session 20: Best practices in data visualization]]
-* [[Class Session 21: Version control with git]]
+
 
 
 #### Spring 2025
