@@ -7,7 +7,7 @@
 * [[Grading]]
 * [[Expectations and Policies]]
 * [[Getting Help]]
-* [[Lecture recordings]]
+
 
 
 ## Weekly Meeting Times
