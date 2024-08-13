@@ -25,7 +25,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 ## Class session materials
 
 
-#### Spring 2023
+#### Fall 2024
 
 * [[Class Session 00: Prior to the first class session]]
 * [[Class Session 01: Course Overview and Getting Started with R]]
@@ -40,7 +40,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 10: Regular expressions, Grep, and Awk]]
 * [[Class Session 11: Bash scripts]]
 
-#### Spring 2024
+#### Spring 2025
 * [[Class Session 12: Introduction to Python]]
 * [[Class Session 13: Python data types and data structures]]
 * [[Class Session 14: Control flow and functions in Python]]
@@ -53,6 +53,6 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 21: Version control with git]]
 
 ##### Final Project
-* [[Spring 2024: Final Project Description]]
+* [[Spring 2025: Final Project Description]]
    * Mar 31 -- One page document on parts 1-3 due
    * Apr 22 -- Full project document due
