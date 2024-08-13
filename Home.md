@@ -35,12 +35,18 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 05: Data wrangling]]
 * [[Class Session 06: Functions and control flow]]
 * [[Class Session 07: In class data wrangling project]]
+
+* [[Class Session 20: Best practices in data visualization]]
+* [[Class Session 21: Version control with git]]
+
+
+#### Spring 2025
+
 * [[Class Session 08: Introduction to Unix]]
 * [[Class Session 09: Working with files and text in Unix]]
 * [[Class Session 10: Regular expressions, Grep, and Awk]]
 * [[Class Session 11: Bash scripts]]
 
-#### Spring 2025
 * [[Class Session 12: Introduction to Python]]
 * [[Class Session 13: Python data types and data structures]]
 * [[Class Session 14: Control flow and functions in Python]]
@@ -49,8 +55,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Class Session 17: More Pandas and Seaborn]]
 * [[Class Session 18: Introduction to SQL]]
 * [[Class Session 19: More on SQL]]
-* [[Class Session 20: Best practices in data visualization]]
-* [[Class Session 21: Version control with git]]
+
 
 ##### Final Project
 * [[Spring 2025: Final Project Description]]
