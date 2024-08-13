@@ -46,7 +46,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 
 * [[Class Session 08: Introduction to Unix]]
 * [[Class Session 09: Working with files and text in Unix]]
-* [[Class Session 10: Regular expressions, Grep, and Awk]]
+* [[Class Session 10: Regular expressions, Grep, and useful pipelines]]
+* [[Awk]]
 * [[Class Session 11: Bash scripts]]
 
 * [[Class Session 12: Introduction to Python]]
