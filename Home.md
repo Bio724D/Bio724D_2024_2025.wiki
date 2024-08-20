@@ -28,6 +28,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 #### Fall 2024
 
 * [[Class Session 00: Prior to the first class session]]
+
+<!--
 * [[Class Session 01: Course Overview and Getting Started with R]]
 * [[Class Session 02: Data import, data types, and data structures in R]]
 * [[Class Session 04: Introduction to ggplot2]]
@@ -63,3 +65,5 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_
 * [[Spring 2025: Final Project Description]]
    * Mar 31 -- One page document on parts 1-3 due
    * Apr 22 -- Full project document due
+
+-->
