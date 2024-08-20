@@ -20,7 +20,7 @@ The course has two **required** meeting times each week:
 
 ## Schedule
 
-See the [Schedule](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/draft_schedule.md).
+See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724_schedule_2024_2025.md).
 
 ## Class session materials
 
