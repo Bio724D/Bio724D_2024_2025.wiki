@@ -17,4 +17,8 @@
     * 1. What is R
     * 2. Getting Started -- focus on the first 4 sections.
 
+4. If you are unfamiliar with the concept of file paths and how to write textual representations of them, review this brief set of [slides on filesystems](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/slides_filesystems.pdf)
+
+   * [penguins.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/penguins.csv) -- For the brief "exercise" at then end of the slides. Make sure to download the "raw" CSV file using the link on that page as we'll be using this data in our first lecture.
+
 
