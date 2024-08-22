@@ -21,4 +21,6 @@
 
    * [penguins.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/penguins.csv) -- For the brief "exercise" at then end of the slides. Make sure to download the "raw" CSV file using the link on that page as we'll be using this data in our first lecture.
 
+   * Also see [Recommendations for file naming schemes]
+
 
