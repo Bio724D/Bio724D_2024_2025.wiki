@@ -2,13 +2,15 @@
 ## Tasks
 
 
-1. Install the latest versions of R and RStudio on your computer. 
+1. Install the latest versions of R, RStudio, and Quarto on your computer. 
 
     - The latest version of R can be downloaded from: https://cran.r-project.org/index.html
 
     - RStudio is a convenient GUI "front end" for working with R. You can download the free, open-source version of "RStudio Desktop" from this link: https://posit.co/download/rstudio-desktop/
     
     - As of August 2024 the latest version of **R is 4.4.1**, and the latest version of **RStudio is 2024.04.2+764** .  If you have an older version of R on your computer make sure to update to these most recent versions.
+
+    - Quarto is a markdown-based publishing system for documenting and sharing your R code. Download it from this link: https://quarto.org/docs/get-started/ 
 
 2. Read "Chapter 01: Getting started with R and RStudio" in [An Introduction to R](https://intro2r.com/chap1.html)
 
