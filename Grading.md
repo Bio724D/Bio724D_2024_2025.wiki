@@ -19,8 +19,8 @@
 
 Final grades will be computed as follows:
 
-* Data Lunch exit tickets: 25% 
+* Data Lunch reflections: 5% 
 * Learning notebook: 5% 
-* Problem sets and final project: 70%
+* Problem sets and final project: 90%
 
 
