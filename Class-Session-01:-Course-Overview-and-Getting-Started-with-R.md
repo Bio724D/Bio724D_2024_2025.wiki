@@ -6,7 +6,7 @@
 
 ## Slides and other materials
 
-* [Slides: Class Orientation and Introduction to R](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/01_Intro.pdf)
+* [Slides: Class Orientation and Introduction to R](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/01_Intro.pdf)
 
 
 * [[In class Quarto template]]
