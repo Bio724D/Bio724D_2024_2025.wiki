@@ -27,7 +27,7 @@
 
 ## Problem set
 
-* [Problem Set 01](https://bio724d.github.io/Bio724D_2024_2025/hw_markdown.html) -- due September 01 (submit via Sakai)
+* [Problem Set 01](https://bio724d.github.io/Bio724D_2024_2025/problem_set_01.html) -- due September 02 (submit via Sakai)
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
 
 
