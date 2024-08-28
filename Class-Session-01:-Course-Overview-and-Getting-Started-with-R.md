@@ -11,7 +11,7 @@
 
 * [Template for Tidyverse Whirlwind Tour](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/quarto_tidyverse_tour_template.qmd)
   
-   * [Fill out Quarto notebook for Tidyverse Whirlwind Tour](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/quarto_tidyverse_tour_complete.qmd)
+   * [Filled out Quarto notebook for Tidyverse Whirlwind Tour](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/quarto_tidyverse_tour_complete.qmd)
 
 
 ## Data used in class
