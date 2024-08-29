@@ -29,6 +29,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 
 * [[Class Session 00: Prior to the first class session]]
 * [[Class Session 01: Course Overview and Getting Started with R]]
+  * [[Lunch Session 01: Github notes]]
 
 <!--
 
