@@ -23,8 +23,9 @@
 ## Reading and video assignments
 
 
-* Intro to R, section 2.4 (working with vectors), chap 3 (Data in R)
-* R for Data Science, chap 3.1 - 3.3
+* [Introduction to dplyr](https://dplyr.tidyverse.org/articles/dplyr.html)
+   * For "base R" equivalents of basic data frame manipulations see [Intro to R](https://intro2r.com/) chapter 3
+* [Intro to R](https://intro2r.com/), section 2.4 (working with vectors)
 * Computing Skills for Biologists, section 8.7-8.9 
 * Video about importing data: [here](https://www.youtube.com/watch?v=BKDkj7I4L-Y)
 
