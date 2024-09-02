@@ -1,0 +1,36 @@
+## Learning goals
+
+* Importing data
+* Basic data frame manipulation using the tidyverse
+* Data types
+
+## Slides and Class Notes
+
+* [Quarto template for dataa import and data frame manipulation](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/import_basic_dplyr_template.qmd)
+  
+
+* [Slides: Data types in R](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/02_datatypes.pdf)
+
+
+## Data used in class
+
+* [`penguins.csv`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/penguins.csv)
+* [`spellman-1998-expression.tsv`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-1998-expression.tsv)
+* [`cryptococcus_tecan_run.txt`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/cryptococcus_tecan_run.txt)
+* [`Nagalakshmi_et_al_2008_TableS2.xls`](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/Nagalakshmi_et_al_2008_TableS2.xls)
+
+
+## Reading and video assignments
+
+
+* Intro to R, section 2.4 (working with vectors), chap 3 (Data in R)
+* R for Data Science, chap 3.1 - 3.3
+* Computing Skills for Biologists, section 8.7-8.9 
+* Video about importing data: [here](https://www.youtube.com/watch?v=BKDkj7I4L-Y)
+
+
+## Problem set
+
+* [Problem Set 02](https://bio724d.github.io/Bio724D_2024_2025/problem_set_02.html), **due 09 September 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+
