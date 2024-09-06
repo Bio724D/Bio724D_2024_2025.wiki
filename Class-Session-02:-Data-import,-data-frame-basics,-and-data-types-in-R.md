@@ -7,6 +7,8 @@
 ## Slides and Class Notes
 
 * [Quarto template for data import and data frame manipulation](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/import_basic_dplyr_template.qmd)
+
+  * [Filled out Quarto document on data import and dplyr basics](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/class_notes/import_basic_dplyr_complete.qmd)
   
 * [Quarto template for data types and data structures](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/02_datatypes_template.qmd)
 
