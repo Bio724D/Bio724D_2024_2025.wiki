@@ -12,6 +12,8 @@
   
 * [Quarto template for data types and data structures](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/02_datatypes_template.qmd)
 
+  * [Filled out Quarto document on data types and data structures](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/class_notes/02_datatypes_complete.qmd)
+
 * [Slides: Data types in R](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/02_datatypes.pdf)
 
 ## Data used in class
