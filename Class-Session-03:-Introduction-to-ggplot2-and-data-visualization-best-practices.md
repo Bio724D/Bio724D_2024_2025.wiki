@@ -38,11 +38,8 @@
 
 * Some tips on data visualization: [Friends Don't Let Friends Make Bad Graphs](https://github.com/cxli233/FriendsDontLetFriends)
 
-
-#### Additional required reading
-
-* Tidyverse Skills for Data Scientists, [sections 4.5-4.10](https://jhudatascience.org/tidyversecourse/dataviz.html)
 * Explore the [ggplot cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization.pdf) and [the Data to Viz](https://www.data-to-viz.com/) website
+
 
 
 ## Problem Set
