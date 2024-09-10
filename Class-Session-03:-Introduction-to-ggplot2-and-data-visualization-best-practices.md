@@ -16,6 +16,9 @@
 * ggdist -- a library for nice distributional plots. https://mjskay.github.io/ggdist/
 * patchwork -- a library for arranging subplots. https://patchwork.data-imaginist.com/
 * ggtext -- HTML interface for formatting text in figures. https://wilkelab.org/ggtext/
+* palmerpenguins -- Easy access to the penguins data set. https://allisonhorst.github.io/palmerpenguins/
+* RColorBrewer -- Useful pre-built color palettes.
+
 
 
 
