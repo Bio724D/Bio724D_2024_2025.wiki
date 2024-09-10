@@ -8,7 +8,7 @@
 
 
 
-* [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/03_ggplot2.pdf)
+* [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/03_ggplot2.pdf)
 
 * [Quarto template for ggplot2 introuction](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/import_basic_dplyr_template.qmd)
 
