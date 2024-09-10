@@ -1,7 +1,7 @@
 ## Learning goals
 
 * Review data visualization best practices and basic principles of designing good plots
-* Learn how to effectively `ggplot2` to make figures and explore your data
+* Learn how to use `ggplot2` to make figures and explore your data
 
 
 ## Slides and Class notes
