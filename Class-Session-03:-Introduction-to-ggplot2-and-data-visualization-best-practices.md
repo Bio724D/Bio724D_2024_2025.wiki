@@ -6,6 +6,8 @@
 
 ## Slides and Class notes
 
+
+
 * [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/03_ggplot.pdf)
 
 * [Quarto template for ggplot2 introuction](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/import_basic_dplyr_template.qmd)
@@ -20,6 +22,9 @@
 * RColorBrewer -- Useful pre-built color palettes.
 
 
+## Data for class sessions
+
+* [nytimes-covid-data-us-states_2022-02.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/nytimes-covid-data-us-states_2022-02.csv) -- Data on COVID cases and deaths, by state, from 2020 to 2022, compiled by the NY Times.
 
 
 
