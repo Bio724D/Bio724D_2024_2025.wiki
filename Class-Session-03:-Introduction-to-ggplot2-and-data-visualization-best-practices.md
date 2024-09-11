@@ -12,6 +12,8 @@
 
 * [Quarto template for ggplot2 introduction](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/03_ggplot2_template.qmd)
 
+   * [Filled out class notes on ggplot2](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/03_ggplot2_complete.qmd)
+
 
 ## Packages to install
 
