@@ -8,7 +8,10 @@
 
 
 
-* [Indexing, filter, and factors](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/04_index_filter_complete.qmd)
+* [Indexing and filtering slides] (https://bio724d.github.io/Bio724D_2024_2025/04_index&filter.pdf)
+
+   * [Quarto document for indexing and filtering notes] 
+(https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/04_index&filter_template.qmd)
 
 
 * [Grouping and summarizing notes](https://bio724d.github.io/Bio724D_2024_2025/grouping_summarizing.html)
