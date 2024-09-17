@@ -1,3 +1,4 @@
+### Class specific texts
 
 The primary textbook is "Computing Skills for Biologists" by Allesina and Wilmes (Princeton Press). 
 
@@ -13,3 +14,10 @@ Reading assignments will also draw heavily on the following texts:
 
 
 Additional readings will include articles from the primary literature as well as web-based materials devoted to specific topics.
+
+### Other recommended texts
+
+* Basic biostats:
+   * [Nature Methods, Points of Significance](http://www.nature.com/collections/qghhqm/pointsofsignificance)
+   * Sokal, R. R. and F. J. Rohlf. 2011. Biometry. W. H. Freeman. 
+   * Whitlock, M. C. and Schluter, D. 2014. The Analysis of Biological Data, W. H. Freeman.
