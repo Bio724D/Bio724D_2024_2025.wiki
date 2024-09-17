@@ -32,6 +32,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
   * [[Lunch Session 01: Github notes]]
 * [[Class Session 02: Data import, data frame basics, and data types in R]]
 * [[Class Session 03: Introduction to ggplot2 and data visualization best practices]]
+* [[Class Session 04: Indexing, filtering, grouping, and summarizing]]
 
 <!--
 
