@@ -7,7 +7,7 @@
 ## Slides and Class notes
 
 
-* [Indexing and filtering slides] (https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/04_index%26filter.pdf)
+* [Indexing and filtering slides](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/04_index%26filter.pdf)
 
    * [Quarto document for indexing and filtering notes] 
 (https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/04_index&filter_template.qmd)
