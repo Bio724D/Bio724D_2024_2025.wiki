@@ -7,7 +7,7 @@
 
 ## Slides class notes
 
-* [Slides: Data wrangling](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/05_data-wrangling.pdf)
+* [Slides: Data wrangling](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/05_data-wrangling.pdf)
 * [Notes: Data wrangling, part I](https://bio724d.github.io/Bio724D_2024_2025/05_data_wrangling_notes.html)
    * [Quarto source: Data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/05_data_wrangling/05_data_wrangling_notes.qmd)
 
@@ -17,10 +17,10 @@
 
 
 * Small example data set
-  * [small-messy-data.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/small-messy-data.csv)
+  * [small-messy-data.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/small-messy-data.csv)
 
 * Spellman 1998 yeast gene expression data
-  * [spellman-1998-expression.tsv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/spellman-1998-expression.tsv)
+  * [spellman-1998-expression.tsv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-1998-expression.tsv)
 
 
 ## Readings
