@@ -23,6 +23,11 @@
 * Spellman 1998 yeast gene expression data
   * [spellman-1998-expression.tsv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-1998-expression.tsv)
 
+* Some extensions to the penguins data
+  * [more_penguins.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/more_penguins.csv)
+  * [penguins_extras.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/penguins_extras.csv)
+  * [penguins_extras_full.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/penguins_extras_full.csv)
+  
 
 ## Readings
 
