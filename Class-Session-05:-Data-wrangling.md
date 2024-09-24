@@ -11,7 +11,7 @@
 * [Notes: Data wrangling, part I](https://bio724d.github.io/Bio724D_2024_2025/05_data_wrangling_notes.html)
    * [Quarto source: Data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/05_data_wrangling/05_data_wrangling_notes.qmd)
 * [Slides: Merges and Joins](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/05_merge&join.pdf)
-* [Quarto notebook for merges and joins](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/05_data_wrangling/05_merge&join.qmd)
+* [Quarto notebook for merges and joins](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/05_data_wrangling/05_merge&join_template.qmd)
 
 
 ## Data and packages used in class
