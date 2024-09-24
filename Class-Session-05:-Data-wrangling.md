@@ -4,26 +4,27 @@
 * Learn how to restructure data using pivoting
 * Learn about data structures appropriate for working with dates and times
 
-## Slides and other materials
 
-* [Slides: Data wrangling](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/05_moreTidyness.pdf)
-* [In class: Factoring and Pivoting](https://bio724d.github.io/Bio724D_2023_2024/factors_pivoting.html)
-* [In class: Code to make Stranding Figure](https://bio724d.github.io/Bio724D_2023_2024/Class-05.html)
+## Slides class notes
+
+* [Slides: Data wrangling](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/05_data-wrangling.pdf)
+* [Notes: Data wrangling, part I](https://bio724d.github.io/Bio724D_2024_2025/05_data_wrangling_notes.html)
+   * [Quarto source: Data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/class_notes/05_data_wrangling/05_data_wrangling_notes.qmd)
+
 
 
 ## Data and packages used in class
 
-* Yeast Colony Morphology
-  * [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/seg_strain_table.csv)
 
-* Simulated Whale Data (similar to Jesse's real whale data)
-  * [Gray_Whale_Strandings_For_Class_MODIFIED.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/Gray_Whale_Strandings_For_Class_MODIFIED.csv)
-  * [RF_Data_for_Class.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/RF_Data_for_Class.csv)
+* Small example data set
+  * [small-messy-data.csv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/small-messy-data.csv)
+
+* Spellman 1998 yeast gene expression data
+  * [spellman-1998-expression.tsv](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/data/spellman-1998-expression.tsv)
 
 
 ## Readings
 
-#### Minimum required reading before class
 
 * Tidyverse Skills for Data Scientists, [sections 2.10.5, and 3.3 -- 3.6](https://jhudatascience.org/tidyversecourse/)
 
