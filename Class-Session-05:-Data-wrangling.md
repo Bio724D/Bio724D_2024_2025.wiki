@@ -25,24 +25,11 @@
 
 ## Readings
 
+* Read the chapter ["Build a plot layer by layer"](https://ggplot2-book.org/layers) in the draft version of "ggplot2: Elegant Graphics for Data Analysis (3e)" 
 
-* Tidyverse Skills for Data Scientists, [sections 2.10.5, and 3.3 -- 3.6](https://jhudatascience.org/tidyversecourse/)
-
-
-#### Having completed the minimum required reading, you should understand:
-
-* The difference between wide and long data formats and what it means to "pivot"  
-* The concept of joining data between data frames
-* How to work with different data types, especially factors and date-times
-* Review: data types; indexing; filtering and sorting
-
-
-#### Additional readings
-
-* [R for Data Science 2e, Factors](https://r4ds.hadley.nz/factors)
-* [R for Data Science 2e, Dates and Times](https://r4ds.hadley.nz/datetimes)
+* Skim the website [A ggplot2 Tutorial for Beautiful Plotting in R](https://www.cedricscherer.com/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/) by Cédric Scherer.
 
 ## Problem Set
 
-* [Problem Set 05](https://bio724d.github.io/Bio724D_2023_2024/problem_set_05.html), due 08 October 2023
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 05](https://bio724d.github.io/Bio724D_2024_2025/problem_set_05.html), **due 30 September 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
