@@ -34,8 +34,10 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 * [[Class Session 03: Introduction to ggplot2 and data visualization best practices]]
 * [[Class Session 04: Indexing, filtering, grouping, and summarizing]]
 * [[Class Session 05: Data wrangling]]
+  * [Slides from Science Drive IT team data lunch presentation](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/ResearchComputingResources.pdf)
+* [[Class Session 06: Advanced ggplot]]
 <!--
-
+* [[Class Session 06: Advanced data wrangling]]
 * [[Class Session 02: Data import, data types, and data structures in R]]
 * [[Class Session 04: Introduction to ggplot2]]
 * [[Class Session 03: Introduction to the Tidyverse]]
