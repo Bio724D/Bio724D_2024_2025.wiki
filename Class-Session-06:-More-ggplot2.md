@@ -6,6 +6,7 @@
 
 ## Slides and class notes
 
+* [Slides: Data wrangling](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/06_bad_graphs.pdf)
 * [Notes: More ggplot2](https://bio724d.github.io/Bio724D_2024_2025/06_more_ggplot2.html)
 
 
