@@ -6,6 +6,8 @@
 
 ## Slides and class notes
 
+* [Notes: More ggplot2](https://bio724d.github.io/Bio724D_2024_2025/06_more_ggplot2.html)
+
 
 ## Data and packages used in class
 
