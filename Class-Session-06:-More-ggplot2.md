@@ -22,18 +22,16 @@
 
 ### Data
 
-* Small example data set
-  * [small-messy-data.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/small-messy-data.csv)
 
 * Spellman 1998 yeast gene expression data
-  * [spellman-1998-expression.tsv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-1998-expression.tsv)
-  * [go_slim_mapping.tab](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/go_slim_mapping.tab)
-
-* Some extensions to the penguins data
-  * [more_penguins.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/more_penguins.csv)
-  * [penguins_extras.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/penguins_extras.csv)
-  * [penguins_extras_full.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/penguins_extras_full.csv)
+  * [spellman-long.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-long.csv)
+  * [spellman-cell-cycle-list.txt](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/spellman-cell-cycle-list.txt)
   
+
+* Microbescope data
+  * [microbescope_clean.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/microbescope_clean.csv)
+
+
 
 ## Readings
 
@@ -42,5 +40,5 @@
 
 ## Problem Set
 
-* [Problem Set 05](https://bio724d.github.io/Bio724D_2024_2025/problem_set_05.html), **due 30 September 2024**
+* [Problem Set 06](https://bio724d.github.io/Bio724D_2024_2025/problem_set_06.html), **due 07 October 2024**
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
