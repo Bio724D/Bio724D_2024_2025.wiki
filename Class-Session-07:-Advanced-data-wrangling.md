@@ -6,7 +6,7 @@
 
 ## Slides and class notes
 
-* [Notes: Data wrangling challenge](https://bio724d.github.io/Bio724D_2024_2025/07_advanced_data_wrangling_template.html)
+* [Notes: Data wrangling challenge](https://bio724d.github.io/Bio724D_2024_2025/07_advanced_data_wrangling.html)
 
 ## Data
 
