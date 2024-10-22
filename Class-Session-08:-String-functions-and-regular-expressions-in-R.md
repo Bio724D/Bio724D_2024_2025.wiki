@@ -30,3 +30,9 @@
 
 * [R for Data Science 2e, Functions](https://r4ds.hadley.nz/functions)
 
+
+## Problem Set
+
+* [Problem Set 08](https://bio724d.github.io/Bio724D_2024_2025/problem_set_08.html), **due 22 October 2024**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+
