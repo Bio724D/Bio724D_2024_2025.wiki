@@ -8,8 +8,7 @@
 
 ## Slides and class notes
 
-* [String basics](
-* [Notes: Data wrangling challenge](https://bio724d.github.io/Bio724D_2024_2025/08_string_basics.html)
+* [String basics](https://bio724d.github.io/Bio724D_2024_2025/08_string_basics.html)
 
 
 ## Data
