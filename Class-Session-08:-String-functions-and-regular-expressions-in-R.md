@@ -11,6 +11,12 @@
 
 ## Data
 
+* [cat_in_hat_excerpt.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/cat_in_hat_excerpt.txt)
+
+* [Passenger pigeon, mitochondrial genome](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/EctMig_mt.fasta)
+
+* [Coelacanth proteins](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/LatCha_protein.fasta)
+
 
 ## Readings
 
