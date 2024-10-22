@@ -12,7 +12,7 @@
 
 * [Regex basics](https://bio724d.github.io/Bio724D_2024_2025/regex.html)
 
-* [stringr cheatsheet](https://bio724d.github.io/Bio724D_2024_2025/regex.pdf)
+* [stringr cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/strings.pdf)
 
 ## Data
 
