@@ -10,7 +10,7 @@
 
 * [String basics](https://bio724d.github.io/Bio724D_2024_2025/08_string_basics.html)
 
-* [Regex basics](https://bio724d.github.io/Bio724D_2024_2025/08_string_basics/regex.html)
+* [Regex basics](https://bio724d.github.io/Bio724D_2024_2025/docs/08_string_basics/regex.html)
 
 ## Data
 
