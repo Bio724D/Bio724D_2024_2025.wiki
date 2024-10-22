@@ -40,6 +40,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
     - [Gray Whale Strandings for Class MODIFIED.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/Gray%20Whale%20Strandings%20For%20Class%20MODIFIED.csv)
     - [RF Data for Class.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/RF%20Data%20for%20Class.csv)
 * [[Class Session 07: Advanced data wrangling]]
+* [[Class Session 08: String functions and regular expressions in R]]
+
 <!--
 * [[Class Session 06: Advanced data wrangling]]
 * [[Class Session 02: Data import, data types, and data structures in R]]
