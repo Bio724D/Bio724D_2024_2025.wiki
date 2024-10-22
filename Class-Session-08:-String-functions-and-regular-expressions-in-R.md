@@ -12,6 +12,8 @@
 
 * [Regex basics](https://bio724d.github.io/Bio724D_2024_2025/regex.html)
 
+* [stringr cheatsheet](https://bio724d.github.io/Bio724D_2024_2025/regex.pdf)
+
 ## Data
 
 * [cat_in_hat_excerpt.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/cat_in_hat_excerpt.txt)
