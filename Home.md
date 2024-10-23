@@ -44,7 +44,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 
 
 
-##### Final Project
+#### Final Project
 * [[Spring 2024: Final Project Description]]
 
 
