@@ -42,6 +42,12 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 * [[Class Session 07: Advanced data wrangling]]
 * [[Class Session 08: String functions and regular expressions in R]]
 
+
+
+##### Final Project
+* [[Spring 2024: Final Project Description]]
+
+
 <!--
 * [[Class Session 06: Advanced data wrangling]]
 * [[Class Session 02: Data import, data types, and data structures in R]]
