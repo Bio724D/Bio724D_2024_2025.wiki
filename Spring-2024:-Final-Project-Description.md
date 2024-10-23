@@ -15,7 +15,7 @@
 
 ### Criteria:
 
-* Provide a full citation and a URL or DOI so that we can easily locate the publication
+* Provide a full citation and a URL or DOI so that we can easily locate the publication. Tell us which figure and panel(s) you plan to reproduce.
 
 * The paper and figure you choose should come from your area of interest, but not from your own lab or that of collaborators
 
