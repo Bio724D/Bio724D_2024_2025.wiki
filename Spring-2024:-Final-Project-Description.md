@@ -10,7 +10,7 @@
 
 **Proposal goal:** Find a figure from the primary literature that you will recreate in R using ggplot or its extensions. Describe how you will go from data to figure.
 
-*** Project goal:** Successfully recreate the figure in a Quarto document
+**Project goal:** Successfully recreate the figure in a Quarto document
 
 
 ### Criteria:
