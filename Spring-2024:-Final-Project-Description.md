@@ -28,9 +28,9 @@
 	* Avoid data sets where you're going to have to do a lot of primary analysis (e.g. complex normalization, model fitting, bootstrapping, simulation, etc) prior to visualization. Instead, choose a figure where most of the steps required are similar to what we've covered in class or the readings (e.g. data processing and wrangling,  data conversion, grouping and faceting, pivoting, filtering, etc)
 
 * Write a short proposal outlining (brief bullet points) the steps that will be involved in going from data to final figure.  This outline should be no more than 1 page.
-- Your outline should not focus on specific code or functions, but rather provide a description of the operations needed to restructure the data into a form where it's ready to be passed to ggplot
-- Describe the key geoms your plot is likely to use
-- Identify any particular challenges you anticipate in either the data preparation or the plotting
+   - Your outline should not focus on specific code or functions, but rather provide a description of the operations needed to restructure the data into a form where it's ready to be passed to ggplot
+  - Describe the key geoms your plot is likely to use
+  - Identify any particular challenges you anticipate in either the data preparation or the plotting
 
 
 
