@@ -23,9 +23,9 @@
 
 * The data required to reproduce the figure should be publically available (e.g. supplemental data available from the publisher's site or a public repository). Provide a URL or DOI for the data.
 
-* Producing the figure or preparing the data for visualization (or both) should be of sufficient complexity as to incorporate key data wrangling or visualization methods we have covered over the course of the semester but not so challenging as to require inordinate amounts of time to complete (remember this is the equivalent of two problem sets)
+* Producing the figure or preparing the data for visualization (or both) should be of sufficient complexity as to incorporate key data wrangling or visualization methods we have covered over the course of the semester, but not so challenging as to require inordinate amounts of time to complete (remember this is the equivalent of two problem sets)
 	* We will provide feedback on this point if we feel the analysis/visualization challenges are insufficient or too hard
-	* Avoid data sets where you're going to have to do a lot of primary analysis (e.g. complex normalization, model fitting, bootstrapping, simulation, etc) prior to visualization. Instead think of figures where most of the steps required are similar to what we've covered in class or the readings (e.g. data processing and wrangling,  data conversion, grouping and faceting, pivoting, filtering, etc)
+	* Avoid data sets where you're going to have to do a lot of primary analysis (e.g. complex normalization, model fitting, bootstrapping, simulation, etc) prior to visualization. Instead, choose a figure where most of the steps required are similar to what we've covered in class or the readings (e.g. data processing and wrangling,  data conversion, grouping and faceting, pivoting, filtering, etc)
 
 * Write a short proposal outlining (brief bullet points) the steps that will be involved in going from data to final figure.  This outline should be no more than 1 page.
 - Your outline should not focus on specific code or functions, but rather provide a description of the operations needed to restructure the data into a form where it's ready to be passed to ggplot
