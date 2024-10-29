@@ -20,6 +20,13 @@
 
 * [The Stranger](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/Gabriela-Mistral_The-Stranger.txt) -- A poem by Gabriela Mistral.
 
+* [weather data 1](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/2024-MAR-week-1.txt)
+
+* [weather data 2](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/2024-MAR-week-2.txt)
+
+* [weather data 3](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/2024-MAR-week-3.txt)
+
+
 ## Readings
 
 
