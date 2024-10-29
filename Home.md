@@ -41,6 +41,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
     - [RF Data for Class.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/RF%20Data%20for%20Class.csv)
 * [[Class Session 07: Advanced data wrangling]]
 * [[Class Session 08: String functions and regular expressions in R]]
+* [[Class Session 09: Control flow and functions in R]]
 
 
 
