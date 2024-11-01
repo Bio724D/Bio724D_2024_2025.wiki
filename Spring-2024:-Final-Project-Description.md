@@ -6,6 +6,8 @@
 * Feedback to you by: November 10
 * Project workshop / troubleshooting: Nov 21
 * Project due date: December 1
+* Make sure to include your Name and NetID at the top of your document
+
 
 
 **Proposal goal:** Find a figure from the primary literature that you will recreate in R using ggplot or its extensions. Describe how you will go from data to figure.
@@ -21,7 +23,7 @@
 
 * In one to three sentences describe what the figure illustrates. If you think the figure could be improved, describe what you would want to change (and if you plan to do so; not required).
 
-* The data required to reproduce the figure should be publically available (e.g. supplemental data available from the publisher's site or a public repository). Provide a URL or DOI for the data.
+* The data required to reproduce the figure should be publically available (e.g. supplemental data available from the publisher's site or a public repository). Provide a URL or DOI for the data.  If the data in the figure is a sheet in an XLS document, or a specific file in a zip archive (or similar) please specify the specific sheet/file that contains the data for the figure you're recreating.
 
 * Producing the figure or preparing the data for visualization (or both) should be of sufficient complexity as to incorporate key data wrangling or visualization methods we have covered over the course of the semester, but not so challenging as to require inordinate amounts of time to complete (remember this is the equivalent of two problem sets)
 	* We will provide feedback on this point if we feel the analysis/visualization challenges are insufficient or too hard
