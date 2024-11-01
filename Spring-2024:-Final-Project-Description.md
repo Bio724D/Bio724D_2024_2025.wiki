@@ -6,8 +6,6 @@
 * Feedback to you by: November 10
 * Project workshop / troubleshooting: Nov 21
 * Project due date: December 1
-* Make sure to include your Name and NetID at the top of your document
-
 
 
 **Proposal goal:** Find a figure from the primary literature that you will recreate in R using ggplot or its extensions. Describe how you will go from data to figure.
@@ -15,7 +13,9 @@
 **Project goal:** Successfully recreate the figure in a Quarto document
 
 
-### Criteria:
+### Instructions/ Criteria:
+
+* Make sure to include your Name and NetID at the top of your document
 
 * Provide a full citation and a URL or DOI so that we can easily locate the publication. Tell us which figure and panel(s) you plan to reproduce.
 
