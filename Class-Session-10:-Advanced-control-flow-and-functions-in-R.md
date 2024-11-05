@@ -18,8 +18,9 @@
 
 ## Readings
 
+* [R Programming for Data Science, Chap 13: Control structures](https://bookdown.org/rdpeng/rprogdatascience/control-structures.html)
 
-* [R for Data Science 2e, For loops in Base R](https://r4ds.hadley.nz/base-r#for-loops)
+* [R Programming for Data Science, Scoping Rules of R, Sections 15.1-15.4](https://bookdown.org/rdpeng/rprogdatascience/scoping-rules-of-r.html)
 
 * [Advanced R, Lexical Scoping](https://adv-r.hadley.nz/functions.html#lexical-scoping)
 
