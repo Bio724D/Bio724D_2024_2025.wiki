@@ -42,6 +42,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 * [[Class Session 07: Advanced data wrangling]]
 * [[Class Session 08: String functions and regular expressions in R]]
 * [[Class Session 09: Control flow and functions in R]]
+* [[Class Session 10: Advanced control flow and functions in R]]
 
 
 
