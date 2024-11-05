@@ -22,7 +22,6 @@
 
 * [R Programming for Data Science, Scoping Rules of R, Sections 15.1-15.4](https://bookdown.org/rdpeng/rprogdatascience/scoping-rules-of-r.html)
 
-* [Advanced R, Lexical Scoping](https://adv-r.hadley.nz/functions.html#lexical-scoping)
 
 
 
