@@ -8,7 +8,7 @@
 
 ## Slides and class notes
 
-* [Control flow and functions, overview](https://bio724d.github.io/Bio724D_2024_2025/09_flow_and_functions.html)
+* [Control flow and functions, overview](https://bio724d.github.io/Bio724D_2024_2025/09_flow_and_functions_complete.html)
 
 * [Control flow and functions, example application](https://bio724d.github.io/Bio724D_2024_2025/09_application_of_controlflow_and_functions.html)
 
