@@ -32,13 +32,13 @@
 
  * Data used in notebook
    
-   * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_observations.csv)
-   * [s_orders.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_orders.csv)
-   * [s_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_families.csv)
-   * [s_genera.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_genera.csv)
-   * [s_species.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_species.csv)
-   * [s_locations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_locations.csv)
-   * [s_trips.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2023_2024/main/data/s_trips.csv)
+   * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_observations.csv)
+   * [s_orders.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_orders.csv)
+   * [s_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_families.csv)
+   * [s_genera.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_genera.csv)
+   * [s_species.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_species.csv)
+   * [s_locations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_locations.csv)
+   * [s_trips.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_trips.csv)
 
 ## Readings and videos
 
