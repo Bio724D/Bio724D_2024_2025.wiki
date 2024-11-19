@@ -24,7 +24,7 @@
 
 * Data used in notebook
    
-   * [birding.sql](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/birding.sql)
+   * [birding.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/birding.db)
    * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_observations.csv)
    * [s_orders.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_orders.csv)
    * [s_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_families.csv)
