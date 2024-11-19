@@ -18,7 +18,7 @@
 * [Class Notes: More SQL](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.html)
   * [Quarto document for the class notes above](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.qmd)
 
-* [Class Notes: Creating an on-disk database]https://bio724d.github.io/Bio724D_2024_2025/12_create_birdingDB.html)
+* [Class Notes: Creating an on-disk database](https://bio724d.github.io/Bio724D_2024_2025/12_create_birdingDB.html)
   * [Quarto document for Creating an on-disk database](https://bio724d.github.io/Bio724D_2024_2025/12_create_birdingDB.qmd)
 
 
