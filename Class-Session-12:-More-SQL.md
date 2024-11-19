@@ -14,6 +14,8 @@
 
 ## Slides and other materials
 
+* [Slides: More SQL](https://github.com/Bio724D/Bio724D_2024_2025/blob/75b3004a68c41e06a1a0851ad451406ce8300b45/slides/12_sql_2.pdf)
+
 
 * [Class Notes: More SQL](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.html)
   * [Quarto document for the class notes above](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.qmd)
