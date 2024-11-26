@@ -19,17 +19,10 @@
         * [Quarto document for Creating an on-disk database](https://bio724d.github.io/Bio724D_2024_2025/12_create_birdingDB.qmd)
 
 
-* Data used in notebook
+* Data used in notebooks
+  * Mapping -- [1:10m Country, State, and County Boundaries for Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
+  * [nc_snouter_sites.tsv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/nc_snouter_sites.tsv) -- A TSV file of North Carolina Blue [Snouter](https://find.library.duke.edu/catalog/DUKE002166756) citing locations.
    
-   * [birding.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/birding.db)
-   * [birding_2.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/birding_2.db)
-   * [s_observations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_observations.csv)
-   * [s_orders.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_orders.csv)
-   * [s_families.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_families.csv)
-   * [s_genera.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_genera.csv)
-   * [s_species.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_species.csv)
-   * [s_locations.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_locations.csv)
-   * [s_trips.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/main/data/s_trips.csv)
 
 ## Readings and videos
 
