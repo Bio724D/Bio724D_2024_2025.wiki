@@ -40,5 +40,6 @@
 * Other resources
   * https://spatialreference.org
   * https://epsg.org/home.html
+  * [US Census Bureau Cartographic Boundary Files](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html)
   * [Campbell and Shin, Essentials of Geographic Information Systems](http://saylordotorg.github.io/text_essentials-of-geographic-information-systems/index.html)
 
