@@ -38,5 +38,7 @@
   * [Geocomputation with R](https://r.geocompx.org/)
 
 * Other resources
+  * https://spatialreference.org
+  * https://epsg.org/home.html
   * [Campbell and Shin, Essentials of Geographic Information Systems](http://saylordotorg.github.io/text_essentials-of-geographic-information-systems/index.html)
 
