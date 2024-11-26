@@ -19,8 +19,9 @@
         * [Quarto document for Creating an on-disk database](https://bio724d.github.io/Bio724D_2024_2025/12_create_birdingDB.qmd)
 
 
-* Data used in notebooks
-  * Mapping -- [1:10m Country, State, and County Boundaries for Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
+## Data used in notebooks
+
+  * Mapping shape files -- [1:10m Country, State, and County Boundaries from Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
   * [nc_snouter_sites.tsv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/nc_snouter_sites.tsv) -- A TSV file of North Carolina Blue [Snouter](https://find.library.duke.edu/catalog/DUKE002166756) citing locations.
    
 
