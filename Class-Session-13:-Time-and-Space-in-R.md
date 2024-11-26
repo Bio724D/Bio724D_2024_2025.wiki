@@ -10,13 +10,13 @@
 
 * Date-Time
     * [Slides: Date-Time]()
-    * [Class Notes: Data-Time](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.html)
-       * [Quarto document for the class notes above](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.qmd)
+    * [Class Notes: Date-Time](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.html)
+       * [Quarto document for the Date-Tim class notes](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.qmd)
 
 * Maps
-    * [Slides: Maps]()
-    * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2024_2025/12_create_birdingDB.html)
-        * [Quarto document for Creating an on-disk database](https://bio724d.github.io/Bio724D_2024_2025/12_create_birdingDB.qmd)
+    * [Slides: Maps](https://github.com/Bio724D/Bio724D_2024_2025/blob/1a4432ce4fc92ca7944e8c77703fe66632e738ad/slides/13_mapping.pdf)
+    * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2024_2025/13_making_maps.html)
+        * [Quarto document for making maps in R](https://bio724d.github.io/Bio724D_2024_2025/13_making_maps.qmd)
 
 
 ## Data used in notebooks
