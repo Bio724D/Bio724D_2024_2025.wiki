@@ -9,12 +9,12 @@
 ## Slides and other materials
 
 * Date-Time
-    * [Slides: Date-Time]()
+    * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/13_datetime.pdf)
     * [Class Notes: Date-Time](https://bio724d.github.io/Bio724D_2024_2025/13_datetime_complete.html)
        * [Quarto document for the Date-Tim class notes](https://bio724d.github.io/Bio724D_2024_2025/13_datetime_complete.qmd)
 
 * Maps
-    * [Slides: Maps](https://github.com/Bio724D/Bio724D_2024_2025/blob/1a4432ce4fc92ca7944e8c77703fe66632e738ad/slides/13_mapping.pdf)
+    * [Slides: Maps](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/13_mapping.pdf)
     * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2024_2025/13_making_maps.html)
         * [Quarto document for making maps in R](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/13_slides_mapplotting/map_plotting_notes.qmd)
 
