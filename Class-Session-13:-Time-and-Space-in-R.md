@@ -10,13 +10,13 @@
 
 * Date-Time
     * [Slides: Date-Time]()
-    * [Class Notes: Date-Time](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.html)
-       * [Quarto document for the Date-Tim class notes](https://bio724d.github.io/Bio724D_2024_2025/12_SQL_02_complete.qmd)
+    * [Class Notes: Date-Time](https://bio724d.github.io/Bio724D_2024_2025/13_datetime_complete.html)
+       * [Quarto document for the Date-Tim class notes](https://bio724d.github.io/Bio724D_2024_2025/13_datetime_complete.qmd)
 
 * Maps
     * [Slides: Maps](https://github.com/Bio724D/Bio724D_2024_2025/blob/1a4432ce4fc92ca7944e8c77703fe66632e738ad/slides/13_mapping.pdf)
     * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2024_2025/13_making_maps.html)
-        * [Quarto document for making maps in R](https://bio724d.github.io/Bio724D_2024_2025/13_making_maps.qmd)
+        * [Quarto document for making maps in R](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/13_slides_mapplotting/map_plotting_notes.qmd)
 
 
 ## Data used in notebooks
