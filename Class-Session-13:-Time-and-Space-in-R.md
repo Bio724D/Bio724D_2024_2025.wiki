@@ -31,6 +31,8 @@
 
 * [Chapter 6: Maps](https://ggplot2-book.org/maps) in [ggplot2: Elegant Graphics for Data Analysis (3e)](https://ggplot2-book.org/) 
 
+* [Mapping Resources at Duke CVDS](https://guides.library.duke.edu/r-geospatial)
+
 * Books on mapping and geospatial data in R
   * [Spatial Data Science with Applications in R](https://r-spatial.org/book/)
   * [Geocomputation with R](https://r.geocompx.org/)
