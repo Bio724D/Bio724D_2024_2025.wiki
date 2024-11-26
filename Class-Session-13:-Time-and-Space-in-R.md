@@ -37,3 +37,6 @@
   * [Spatial Data Science with Applications in R](https://r-spatial.org/book/)
   * [Geocomputation with R](https://r.geocompx.org/)
 
+* Other resources
+  * [Campbell and Shin, Essentials of Geographic Information Systems](http://saylordotorg.github.io/text_essentials-of-geographic-information-systems/index.html)
+
