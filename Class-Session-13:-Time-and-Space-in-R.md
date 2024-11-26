@@ -27,6 +27,11 @@
 
 ## Readings and videos
 
-* [Spatial Data Science with Applications in R](https://r-spatial.org/book/)
-* [Geocomputation with R](https://r.geocompx.org/)
+* [Chapter 17: Dates and Times](https://r4ds.hadley.nz/datetimes) in [R for Data Science (2e)](https://r4ds.hadley.nz/)
+
+* [Chapter 6: Maps](https://ggplot2-book.org/maps) in [ggplot2: Elegant Graphics for Data Analysis (3e)](https://ggplot2-book.org/) 
+
+* Books on mapping and geospatial data in R
+  * [Spatial Data Science with Applications in R](https://r-spatial.org/book/)
+  * [Geocomputation with R](https://r.geocompx.org/)
 
