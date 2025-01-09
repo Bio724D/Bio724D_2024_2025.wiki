@@ -14,8 +14,8 @@
 
 The course has two **required** meeting times each week:
 
-* Tue 3:05pm - 5:35pm in BioSci 154 -- Lecture and hands-on
-* Thurs 12:00 - 1:00pm in BioSci 0076 -- Brown bag lunch discussion
+* Tue 3:05pm - 5:35pm in FFSC 2237 -- Lecture and hands-on
+* Thurs 12:00 - 1:00pm in BioSci 144 -- Brown bag lunch discussion
 
 
 ## Schedule
@@ -49,9 +49,16 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 
 
 
-#### Final Project
-* [[Spring 2024: Final Project Description]]
+#### Final Project: Fall 2024
+* [[Fall 2024: Final Project Description]]
 
+#### Spring 2025
+
+* [[Class Session 14: Spring semester introduction, mechanics, Unix overview]]
+
+
+#### Final Project: Spring 2025
+* [[Spring 2025: Final Project Description]]
 
 <!--
 * [[Class Session 06: Advanced data wrangling]]
