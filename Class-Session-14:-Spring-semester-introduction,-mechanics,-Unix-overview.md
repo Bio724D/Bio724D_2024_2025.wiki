@@ -1,17 +1,26 @@
-## Learning goals
+## Goals
 
-* Learn the basics of working with date and time information in R
+* Introductions
 
-* Learn the basics of working with map data in R
+* Overview of what we're covering in the Spring semester
+
+* Why Unix?
 
 
 
 ## Homework
 
+* Reserve a Linux VM on the Duke Virtual Computing Management website -- https://vcm.duke.edu/
+
+  * Follow the instructions here: https://bio724d.github.io/Bio724D_2023_2024/duke-vm-tutorial.html
 
 
+* Install
 
-* [Software Carpentry introduction to Unix, episodes 1 and 2](https://swcarpentry.github.io/shell-novice/)
+  * Cyberduck -- an SFTP client. https://cyberduck.io/
+
+  * Visual Studio Code -- a programmer's text editor. https://code.visualstudio.com/
+
 
 
 ## Readings and videos
