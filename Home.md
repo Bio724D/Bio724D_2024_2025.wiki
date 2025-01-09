@@ -25,7 +25,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 ## Class session materials
 
 
-#### Fall 2024
+### Fall 2024
 
 * [[Class Session 00: Prior to the first class session]]
 * [[Class Session 01: Course Overview and Getting Started with R]]
@@ -52,7 +52,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 #### Final Project: Fall 2024
 * [[Fall 2024: Final Project Description]]
 
-#### Spring 2025
+### Spring 2025
 
 * [[Class Session 14: Spring semester introduction, mechanics, Unix overview]]
 
