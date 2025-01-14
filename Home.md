@@ -55,6 +55,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 ### Spring 2025
 
 * [[Class Session 14: Spring semester introduction, mechanics, Unix overview]]
+* [[Class Session 15: Getting started with Unix]]
 
 
 #### Final Project: Spring 2025
