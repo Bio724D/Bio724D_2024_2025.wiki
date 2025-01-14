@@ -13,6 +13,10 @@
 
 ## Slides and other materials
 
+* [Connecting to your VM using SSH](https://bio724d.github.io/Bio724D_2024_2025/duke-vm-tutorial.html#connecting-to-your-vm-via-ssh)
+
+* [Connecting to your VM using Cyberduck](https://bio724d.github.io/Bio724D_2024_2025/duke-vm-tutorial.html#connecting-to-your-vm-via-cyberduck)
+
 * [Unix cheatsheet, part I]()
 
 ## Data
