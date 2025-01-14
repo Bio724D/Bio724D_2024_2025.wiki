@@ -31,5 +31,5 @@
 
 ## Problem Set
 
-* [Problem Set 14](https://bio724d.github.io/Bio724D_2024_2025/problem_set_15.html), **due 20 January 2025**
+* [Problem Set 14](https://bio724d.github.io/Bio724D_2024_2025/problem_set_14.html), **due 20 January 2025**
 
