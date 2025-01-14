@@ -17,7 +17,7 @@
 
 * [Connecting to your VM using Cyberduck](https://bio724d.github.io/Bio724D_2024_2025/duke-vm-tutorial.html#connecting-to-your-vm-via-cyberduck)
 
-* [Unix cheatsheet, part I]()
+* [Unix cheatsheet, part I](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_cheatsheet_01.md)
 
 ## Data
 
