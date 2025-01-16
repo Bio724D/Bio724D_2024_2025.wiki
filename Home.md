@@ -56,6 +56,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 
 * [[Spring semester intro: Spring semester introduction, mechanics, Unix overview]]
 * [[Class Session 14: Getting started with Unix]]
+   * [Using Visual Studio Code with your Duke VM](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/practical-tutorials/remote-development-vscode.md)
 
 
 #### Final Project: Spring 2025
