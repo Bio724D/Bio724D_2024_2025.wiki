@@ -14,6 +14,8 @@
 
 * [Unix data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/class_notes/unix_data_wrangling_partII.txt)
 
+   * [Filled out version of data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/class_notes/unix_data_wrangling_partII_filled.txt)
+
 * [Unix cheatsheet, part II](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_cheatsheet_02.md)
 
 ## Data
