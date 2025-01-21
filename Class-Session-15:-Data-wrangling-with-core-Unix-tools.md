@@ -18,6 +18,8 @@
 
 ## Data
 
+* [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/IOC_14.2.csv)
+
 * [saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/saccharomyces_cerevisiae_R64-5-1_20240529.gff.gz) -- The current release of the reference budding yeast (Saccharomyces cerevisiae) genome annotation in GFF format from [SGD](https://yeastgenome.org/).
 
    * [GFF3 format specification](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
