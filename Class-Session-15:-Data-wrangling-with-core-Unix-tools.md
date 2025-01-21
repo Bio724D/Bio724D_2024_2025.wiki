@@ -10,7 +10,7 @@
 
 ## Slides and other materials
 
-* [Unix data wrangling, part I]()
+* [Unix data wrangling, part I](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/class_notes/unix_data_wrangling_partI.txt)
 
 * [Unix data wrangling, part II](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/class_notes/unix_data_wrangling_partII.txt)
 
