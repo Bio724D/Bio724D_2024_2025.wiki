@@ -2,6 +2,7 @@
 
 ## Course information
 
+* [[Description and Goals]]
 * [[Instructors]]
 * [[Texts]]
 * [[Grading]]
