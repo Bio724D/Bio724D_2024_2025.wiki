@@ -14,6 +14,8 @@
 ## Data
 
 * [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/IOC_14.2.csv)
+* [An excerpt of "Goodnight Moon" by Margaret Wise Brown](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/goodnight_moon_excerpt.txt)
+
 
 
 ## Readings and videos
