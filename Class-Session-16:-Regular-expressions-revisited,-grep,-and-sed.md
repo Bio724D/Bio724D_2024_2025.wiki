@@ -4,6 +4,7 @@
 * Review the concept and syntax of regular expressions
 * Extend your knowledge of grep for efficient text filter
 * Learn how to use sed for text transformations
+* If time allows, we'll also start diving into Awk
 
 ## Slides and other materials
 
