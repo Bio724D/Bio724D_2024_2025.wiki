@@ -12,6 +12,8 @@
 
 * [Introduction to sed](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_sed.md)
 
+* [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/kernighan_awk_help.txt)
+
 ## Data
 
 * [IOC_14.2.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/IOC_14.2.csv)
