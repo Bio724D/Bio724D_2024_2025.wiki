@@ -10,6 +10,8 @@
 
 * [Unix cheatsheet, part III](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_cheatsheet_03.md)
 
+* [Regex review and encodings](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/16_Unix_text.pdf)
+
 * [Introduction to sed](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_sed.md)
 
 * [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/kernighan_awk_help.txt)
