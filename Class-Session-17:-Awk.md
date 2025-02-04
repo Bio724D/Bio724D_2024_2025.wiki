@@ -1,0 +1,28 @@
+## Learning goals
+
+* Learn the basics of the Awk programming language for manipulating textual and tabular data
+
+
+## Slides and other materials
+
+* [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_kernighan_awk_overview.txt)
+
+## Data
+
+*
+
+
+
+## Readings and videos
+
+* [The AWK Programming Language, 2nd edition, Chapters 1-2](https://find.library.duke.edu/catalog/DUKE99119271680008501) -- available online from the Duke Libraries.
+
+
+
+
+## Problem Set
+
+* [Problem Set 17](https://bio724d.github.io/Bio724D_2024_2025/problem_set_16.html), **due 10 February 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+
+
