@@ -14,7 +14,7 @@
 
 * [Introduction to sed](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_sed.md)
 
-* [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/kernighan_awk_help.txt)
+* [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_kernighan_awk_overview.txt)
 
 ## Data
 
@@ -27,14 +27,14 @@
 
 * [CLI text processing with GNU grep and ripgrep: Chap 2-4](https://learnbyexample.github.io/learn_gnugrep_ripgrep/)
 
-* [Introduction to Awk, 2nd ed, Chapter 1](https://duke.summon.serialssolutions.com/?s.fvf%5B%5D=ContentType%2CBook+%2F+eBook%2Cf&s.fvf%5B%5D=IsFullText%2Ctrue%2Cf&s.q=The+Awk+programming+language#!/search?ho=t&include.ft.matches=f&fvf=ContentType,Book%20%2F%20eBook,f%7CIsFullText,true,f&l=en&q=The%20Awk%20programming%20language%20aho%20Alfred%202023)
+* [The Awk Programming Language, 2nd edition, Chapter 1](https://find.library.duke.edu/catalog/DUKE99119271680008501)
 
 
 
 
 ## Problem Set
 
-* [Problem Set 16](https://bio724d.github.io/Bio724D_2024_2025/problem_set_16.html), **due 03 January 2025**
+* [Problem Set 16](https://bio724d.github.io/Bio724D_2024_2025/problem_set_16.html), **due 03 February 2025**
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
 
 
