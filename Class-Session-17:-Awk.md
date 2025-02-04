@@ -21,6 +21,8 @@
 
 * [The AWK Programming Language, 2nd edition, Chapters 1-2](https://find.library.duke.edu/catalog/DUKE99119271680008501) -- available online from the Duke Libraries.
 
+* Oram, A. 2021. [Awk: The Power and Promise of a 40-Year-Old Language](https://www.fosslife.org/awk-power-and-promise-40-year-old-language)
+
 
 
 
