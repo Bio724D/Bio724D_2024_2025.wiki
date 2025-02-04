@@ -9,6 +9,12 @@
 
 * [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_kernighan_awk_overview.txt)
 
+* [GFF format](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md)
+
+* [The BED format](https://bedtools.readthedocs.io/en/latest/content/general-usage.html)
+
+
+
 
 
 ## Readings and videos
