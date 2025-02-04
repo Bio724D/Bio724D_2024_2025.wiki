@@ -5,6 +5,8 @@
 
 ## Slides and other materials
 
+* [Slides: Awk](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/awk/slides-regex-grep-awk.pdf)
+
 * [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_kernighan_awk_overview.txt)
 
 ## Data
@@ -22,7 +24,7 @@
 
 ## Problem Set
 
-* [Problem Set 17](https://bio724d.github.io/Bio724D_2024_2025/problem_set_16.html), **due 10 February 2025**
+* [Problem Set 17](https://bio724d.github.io/Bio724D_2024_2025/problem_set_16\7.html), **due 10 February 2025**
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
 
 
