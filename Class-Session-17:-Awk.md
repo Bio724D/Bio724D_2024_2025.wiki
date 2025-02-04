@@ -9,10 +9,6 @@
 
 * [Brian Kernighan's Awk Summary](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_kernighan_awk_overview.txt)
 
-## Data
-
-*
-
 
 
 ## Readings and videos
