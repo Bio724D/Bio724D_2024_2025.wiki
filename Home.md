@@ -61,6 +61,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 * [[Class Session 15: Data wrangling with core Unix tools]]
 * [[Class Session 16: Regular expressions revisited, grep, and sed]]
    * [[Program and environment management using apt and conda]]
+* [[Class Session 17: Awk]]
 
 
 #### Final Project: Spring 2025
