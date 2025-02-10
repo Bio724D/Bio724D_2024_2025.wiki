@@ -9,7 +9,7 @@
 
 * Additional information
 
-  * [The `PATH` variable in Unix](unix_paths.md)
+  * [The `PATH` variable in Unix](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_paths.md)
   * [Bash startup files](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_bash_startup.md)
   * [Bash syntax](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_bash_syntax.md)
   * [Bash scripts: different levels of complexity](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/class_notes/unix_bash_scripts.md)
