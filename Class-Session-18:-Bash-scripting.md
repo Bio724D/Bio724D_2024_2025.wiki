@@ -5,7 +5,7 @@
 
 ## Slides and other materials
 
-* [Slides: Awk](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/awk/slides-regex-grep-awk.pdf)
+* [Slides: Bash](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/awk/slides-bash.pdf)
 
 * Additional information
 
