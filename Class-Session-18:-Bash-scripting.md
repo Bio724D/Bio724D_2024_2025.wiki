@@ -1,0 +1,31 @@
+## Learning goals
+
+* Learn the syntax of Bash scripting
+
+
+## Slides and other materials
+
+* [Slides: Awk](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/awk/slides-regex-grep-awk.pdf)
+
+* Additional information
+
+  * [The `PATH` variable in Unix]()
+
+
+
+
+## Readings and videos
+
+* [Software Carpentry, The Unix Shell: Loops (Chapter 05) and Shell Scripts (Chapter 06)](https://swcarpentry.github.io/shell-novice/05-loop.html)
+* Computing Skills for Biologists, 1.7-1.10
+* [Paul's notes on Bash scripts](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/bash_scripts.md)
+* [Paul's broader notes on bash scripting](https://github.com/Bio724/Bio724-Lecture-Notes/blob/main/lecture-bash/overview.md)
+
+
+
+## Problem Set
+
+* [Problem Set 18](https://bio724d.github.io/Bio724D_2024_2025/problem_set_18.html), **due 17 February 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/templates/ProblemSet_template.qmd).
+
+
