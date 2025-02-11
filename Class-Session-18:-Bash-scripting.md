@@ -5,7 +5,8 @@
 
 ## Slides and other materials
 
-* [Slides: Bash](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/awk/slides-bash.pdf)
+* [Slides: Bash](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/bash.pdf)
+* [Slides: Bash Examples](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/bash_examples/slides-bash_examples.pdf)
 
 * RefSeq URLs for in class examples:
 
