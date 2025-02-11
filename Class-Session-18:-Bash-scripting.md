@@ -28,6 +28,7 @@
 
 * [Software Carpentry, The Unix Shell: Loops (Chapter 05) and Shell Scripts (Chapter 06)](https://swcarpentry.github.io/shell-novice/05-loop.html)
 * Computing Skills for Biologists, 1.7-1.10
+* [GNU Bash Manual](https://www.gnu.org/software/bash/manual/)
 
 
 ## Problem Set
