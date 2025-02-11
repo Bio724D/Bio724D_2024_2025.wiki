@@ -5,7 +5,7 @@
 
 ## Slides and other materials
 
-* [Slides: Bash](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/18_Unix_scripting.pdf)
+* [Slides: Unix scripting with Bash](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/18_Unix_scripting.pdf)
 * [Slides: Bash Examples](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/bash_examples/slides-bash_examples.pdf)
 
 * RefSeq URLs for in class examples:
