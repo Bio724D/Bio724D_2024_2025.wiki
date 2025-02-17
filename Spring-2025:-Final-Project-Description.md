@@ -2,7 +2,7 @@
 
 **Goal:**  For your final projects in Bio 724, we want to encourage you to think both broadly and concretely about the computational and data analytical challenges you will face as you undertake your dissertation research. You will design and propose a data analysis workflow to solve a complex problem related to your research interests.  We will not ask you to implement this workflow, but you will have ample opportunity to get feedback from both the instructors and your fellow students, to iterate on the design and details of your workflow, and to explain and defend your final workflow to the rest of the class.
 
-## Due March XX: One page maximum.
+## Due March 20: One page maximum.
 
 1. Propose a complex computational or data analysis challenge that you anticipate you will face in the context of your research.
 
@@ -10,7 +10,10 @@
 
 3. Include a link and description to one or more exemplar data sets and published analysis that are similar in goals and scale to what you're proposing.  Where appropriate, point out key differences or novel aspects of what you hope to achieve.
 
-## Due Apr XX: 4-6 page document, annotated outline format preferable
+* We will provide feedback on your proposal by March 27
+
+
+## Due Apr 27: 4-6 page document, annotated outline format preferable
 
 Points 1-3 above, edited and polished based on feedback from instructors
 
