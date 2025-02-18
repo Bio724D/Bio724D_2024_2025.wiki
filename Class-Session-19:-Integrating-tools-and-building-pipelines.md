@@ -10,8 +10,21 @@
 
 ## Slides and other materials
 
-* [Pipeline Building](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/19_Unix_Pipelines.html)
+* [Unix Pipeline Building](https://bio724d.github.io/Bio724D_2024_2025/19_Unix_Pipelines.html)
+   
+   * See also our lecture notes from the fall semester on [Building an R pipeline for text parsing](https://bio724d.github.io/Bio724D_2024_2025/09_application_of_controlflow_and_functions.html)
 
+## Data for examples
+
+   * GFF files
+     * [Cryptococcus neoformans H99]()
+     * [Cryptococcus deneoformans JEC21]()
+     * [Cryptococcus gattii WM276]()
+
+   * Genome FASTA files
+     * [Cryptococcus neoformans H99]()
+     * [Cryptococcus deneoformans JEC21]()
+     * [Cryptococcus gattii WM276]()
 
 ## Readings and videos
 
