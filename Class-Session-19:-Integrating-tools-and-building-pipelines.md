@@ -21,15 +21,6 @@
      * [Cryptococcus deneoformans JEC21 Annotated Proteins](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansJEC21_AnnotatedProteins.fasta)
      * [Cryptococcus gattii WM276 Annotated Proteins](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CgattiiWM276_AnnotatedProteins.fasta)
 
-   * GFF files
-     * [Cryptococcus neoformans H99 GFF](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansH99.gff)
-     * [Cryptococcus deneoformans JEC21 GFF](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansJEC21.gff)
-     * [Cryptococcus gattii WM276 GFF](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CgattiiWM276.gff)
-
-   * Genome FASTA files
-     * [Cryptococcus neoformans H99 FASTA](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansH99_Genome.fasta)
-     * [Cryptococcus deneoformans JEC21 FASTA](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansJEC21_Genome.fasta)
-     * [Cryptococcus gattii WM276 FASTA](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CgattiiWM276_Genome.fasta)
 
 ## Readings and videos
 
