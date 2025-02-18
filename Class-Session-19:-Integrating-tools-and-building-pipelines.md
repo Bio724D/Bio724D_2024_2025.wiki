@@ -16,6 +16,11 @@
 
 ## Data for examples
 
+   * Cryptococcus Protein FASTA files
+     * [Cryptococcus neoformans H99 FASTA](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansH99_AnnotatedProteins.fasta)
+     * [Cryptococcus deneoformans JEC21 FASTA](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansJEC21_AnnotatedProteins.fasta)
+     * [Cryptococcus gattii WM276 FASTA](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CgattiiWM276_AnnotatedProteins.fasta)
+
    * GFF files
      * [Cryptococcus neoformans H99 GFF](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansH99.gff)
      * [Cryptococcus deneoformans JEC21 GFF](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansJEC21.gff)
