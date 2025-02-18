@@ -10,7 +10,7 @@
 
 ## Slides and other materials
 
-* [Slides: Unix scripting with Bash](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/18_Unix_scripting.pdf)
+* [Pipeline Building](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/19_Unix_Pipelines.html)
 
 
 ## Readings and videos
