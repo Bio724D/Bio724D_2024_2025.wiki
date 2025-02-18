@@ -17,14 +17,14 @@
 ## Data for examples
 
    * GFF files
-     * [Cryptococcus neoformans H99]()
-     * [Cryptococcus deneoformans JEC21]()
-     * [Cryptococcus gattii WM276]()
+     * [Cryptococcus neoformans H99 GFF](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansH99.gff)
+     * [Cryptococcus deneoformans JEC21 GFF](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansJEC21.gff)
+     * [Cryptococcus gattii WM276 GFF](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CgattiiWM276.gff)
 
    * Genome FASTA files
-     * [Cryptococcus neoformans H99]()
-     * [Cryptococcus deneoformans JEC21]()
-     * [Cryptococcus gattii WM276]()
+     * [Cryptococcus neoformans H99 FASTA]()
+     * [Cryptococcus deneoformans JEC21 FASTA]()
+     * [Cryptococcus gattii WM276 FASTA]()
 
 ## Readings and videos
 
