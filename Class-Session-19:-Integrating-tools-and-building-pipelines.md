@@ -9,7 +9,7 @@
 
 
 ## Slides and other materials
-* [Slides: Unix scripting with Bash](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/19_Unix_wrapup.pdf)
+* [Slides: Unix wrap up](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/19_Unix_wrapup.pdf)
 * [Unix Pipeline Building](https://bio724d.github.io/Bio724D_2024_2025/19_Unix_integration.html)
    
    * See also our lecture notes from the fall semester on [Building an R pipeline for text parsing](https://bio724d.github.io/Bio724D_2024_2025/09_application_of_controlflow_and_functions.html)
