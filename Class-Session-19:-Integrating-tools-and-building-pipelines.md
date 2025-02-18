@@ -16,6 +16,7 @@
 
 ## Data for examples
 
+   * [Cryptococcus gene list](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/Cryptococcus_gene_species_id_list.csv)
    * Cryptococcus Protein FASTA files
      * [Cryptococcus neoformans H99 Annotated Proteins](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansH99_AnnotatedProteins.fasta)
      * [Cryptococcus deneoformans JEC21 Annotated Proteins](https://github.com/Bio724D/Bio724D_2024_2025/raw/refs/heads/main/data/FungiDB-68_CneoformansJEC21_AnnotatedProteins.fasta)
