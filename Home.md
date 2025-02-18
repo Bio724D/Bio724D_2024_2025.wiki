@@ -63,6 +63,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
    * [[Program and environment management using apt and conda]]
 * [[Class Session 17: Awk]]
 * [[Class Session 18: Bash scripting]]
+* [[Class Session 19: Integrating tools and building pipelines]]
 
 
 #### Final Project: Spring 2025
