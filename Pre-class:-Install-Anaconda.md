@@ -2,7 +2,7 @@ For our Python class sessions, we recommend you install Python and associated pa
 
 You can download the Anaconda installer for your operating system here:
 
-https://www.anaconda.com/download/success
+[Anaconda download link](https://www.anaconda.com/download/success)
 
 We recommend you install Anaconda and then launch the program and go through the default update procedures it will prompt you with. 
 
