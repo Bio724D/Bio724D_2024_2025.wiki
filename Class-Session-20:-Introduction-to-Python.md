@@ -10,7 +10,7 @@
 * [Slides: Introduction to Python](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/slides/20_intro_python.pdf)
 * [Class 20 snippets notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/Snippets_20.ipynb)
 * Example Python notebooks
-  * [Boolean network modeling in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/boolean_networks_example.ipynb)
+  * [Boolean network modeling in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/boolean_networks_example_template.ipynb)
 
 
 
