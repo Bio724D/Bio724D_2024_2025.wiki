@@ -21,5 +21,5 @@
 
 ## Problem Set
 
-* [Problem Set 20](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/problem_set_20.ipynb), due 03 March 2025
+* [Problem Set 20](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_20.ipynb), due 03 March 2025
   * Submit your Jupyter notebook (`.ipynb`) on Canvas 
