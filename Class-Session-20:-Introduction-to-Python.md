@@ -11,7 +11,9 @@
 * Example Python notebooks
   * [Class 20 snippets notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/20_py_intro.ipynb)
   * [Class 20 completed notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/20_py_intro_complete.ipynb)
-  * [Boolean network modeling in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/boolean_networks_example_template.ipynb)
+  * [Boolean network modeling in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/boolean_networks_example.ipynb)
+     * Another example of simulation using "Logic approximations" and coupled ODEs:  [Modeling Gene Networks with Ordinary Differential Equations and Logic Approximations](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/GRNs-logic-approx.ipynb)
+
 
 
 
