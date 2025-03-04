@@ -19,6 +19,10 @@
 
 ## Readings
 
+* Prior to our data lunch on Thursday (featuring Steve Haase), please take a look at this notebook:
+
+  * [Modeling the yeast cell cycle with Boolean networks](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/yeast-cell-cycle-TF-network.ipynb)
+
 * Computing Skills for Biologists, Chap 4
 
 ## Problem Set
