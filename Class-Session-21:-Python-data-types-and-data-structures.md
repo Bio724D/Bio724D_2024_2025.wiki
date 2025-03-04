@@ -9,7 +9,7 @@
 ## Slides and other materials
 
 * [Slides: Python data types and structures](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/21_datatypes_python.pdf)
-* [Class 21: Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/python-basic-types-and-structures.ipynb)
+* [Class 21: Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/21_py_datatypes.ipynb)
 * [Example: File parsing in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/parsing_files_example.ipynb)
    * [covid-ref.fasta](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/covid-ref.fasta) 
    * [Spike-protein-aligned.fasta](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/Spike-protein-aligned.fasta)
