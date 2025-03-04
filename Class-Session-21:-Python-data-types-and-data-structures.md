@@ -1,0 +1,23 @@
+## Learning goals
+
+* Know the standard built-in data types in Python
+* Become familiar with lists, tuples, dictionaries and sets
+* Understanding standard indexing in Python
+* Understand dictionary lookup in Python
+* Learn about some of the common methods associated with the basic data structures and types
+
+## Slides and other materials
+
+* [Slides: Python data types and structures](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/21_datatypes_python.pdf)
+* [Class 21: Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/python-basic-types-and-structures.ipynb)
+* [Example: File parsing in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/parsing_files_example.ipynb)
+
+
+## Readings
+
+* Computing Skills for Biologists, Chap 4
+
+## Problem Set
+
+* [Problem Set 21](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_21.ipynb), due 10 Mar 2025
+  * Submit your Jupyter notebook on Canvas (`.ipynb`)
