@@ -12,8 +12,8 @@
 * [Class 21: Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/python-basic-types-and-structures.ipynb)
 * [Example: File parsing in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/parsing_files_example.ipynb)
    * [covid-ref.fasta](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/covid-ref.fasta) 
-   * [nytimes-covid-data-us-states_2022-02.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/nytimes-covid-data-us-states_2022-02.csv)
    * [Spike-protein-aligned.fasta](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/Spike-protein-aligned.fasta)
+   * [nytimes-covid-data-us-states_2022-02.csv](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/nytimes-covid-data-us-states_2022-02.csv)
    
 
 
