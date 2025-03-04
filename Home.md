@@ -66,6 +66,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 * [[Class Session 19: Integrating tools and building pipelines]]
 * [[Class Session 20: Introduction to Python]]
    * [[Pre-class: Install Anaconda]]
+* [[Class Session 21: Python data types and data structures]]
 
 
 
@@ -96,7 +97,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 * [[Class Session 11: Bash scripts]]
 
 * [[Class Session 12: Introduction to Python]]
-* [[Class Session 13: Python data types and data structures]]
+
 * [[Class Session 14: Control flow and functions in Python]]
 * [[Class Session 15: Numpy and Matplotlib]]
 * [[Class Session 16: Pandas]]
