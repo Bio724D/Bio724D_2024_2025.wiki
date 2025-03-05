@@ -21,6 +21,8 @@
 
 * Computing Skills for Biologists, Chapter 3
 
+* [The features of Python's help() function ](https://www.pythonmorsels.com/help-features/)
+
 
 ## Problem Set
 
