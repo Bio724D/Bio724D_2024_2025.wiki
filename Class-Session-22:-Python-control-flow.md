@@ -14,9 +14,9 @@
 
 ## Readings
 
-* Downey, Think Python
-  * [Chap 7: Iteration and Search](https://allendowney.github.io/ThinkPython/chap07.html)
-* Computing Skills for Biologists, Chap 4
+* Computing Skills for Biologists, Chap 3, section 3.6 
+* Downey, Think Python, [Chap 7: Iteration and Search](https://allendowney.github.io/ThinkPython/chap07.html)
+
 
 ## Problem Set
 
