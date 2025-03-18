@@ -8,16 +8,14 @@
 ## Slides and other materials
 
 * [Slides: Python control flow](https://github.com/Bio724D/Bio724D_2023_2024/raw/main/slides/22_Py_controlflow.pdf)
-* [Class 22: Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/21_py_datatypes.ipynb)
+* [Class 22: Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_py_datatypes.ipynb)
 
 
 
 ## Readings
 
-* Downey, Think Python 2e 
-  * [Chap 3: Functions](https://greenteapress.com/thinkpython2/html/thinkpython2004.html)
-  * [Chap 6: Fruitful functions](https://greenteapress.com/thinkpython2/html/thinkpython2007.html)
-  * [Chap 7: Iteration](https://greenteapress.com/thinkpython2/html/thinkpython2008.html)
+* Downey, Think Python
+  * [Chap 7: Iteration and Search](https://allendowney.github.io/ThinkPython/chap07.html)
 * Computing Skills for Biologists, Chap 4
 
 ## Problem Set
