@@ -9,8 +9,8 @@
 
 * [Slides: Python control flow](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/22_Py_flow%26fns.pdf)
 * [Class 22: Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_py_FF.ipynb)
-
-
+* [short.fasta] (https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/short.fasta)
+* [LatCha_protein.fasta](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/LatCha_protein.fasta)
 
 ## Readings
 
