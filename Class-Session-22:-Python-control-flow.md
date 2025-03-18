@@ -16,6 +16,7 @@
 
 * Computing Skills for Biologists, Chap 3, section 3.6 
 * Downey, Think Python, [Chap 7: Iteration and Search](https://allendowney.github.io/ThinkPython/chap07.html)
+* Kuchling, A. M. Python Functional Programming HOWTO [https://docs.python.org/3/howto/functional.html#]
 
 
 ## Problem Set
