@@ -13,8 +13,8 @@
    * Data for above
      * [short.fasta](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/short.fasta)
      * [LatCha_protein.fasta](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/LatCha_protein.fasta)
-* [Class 22: Iterators Practice Notebook](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_iterators_plus_empty.ipynb)
-   * [Class 22: Iterators Practice Notebook Complete](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_iterators_plus.ipynb)
+* [Class 22: Iterators Practice Template](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_iterators_plus_empty.ipynb)
+   * [Class 22: Iterators Practice Complete](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/22_iterators_plus.ipynb)
 
 ## Readings
 
