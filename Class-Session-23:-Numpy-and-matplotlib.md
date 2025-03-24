@@ -27,5 +27,5 @@
 
 ## Problem Set
 
-* [Problem Set 12](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/docs/problem_set_12.ipynb), due 22 Jan 2024
-  * Submit your Jupyter notebook on Sakai (`.ipynb`)
+* [Problem Set 23](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_23.ipynb), due 31 March 2025
+  * Submit your Jupyter notebook via your Github repo (`.ipynb`)
