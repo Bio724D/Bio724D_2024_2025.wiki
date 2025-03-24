@@ -68,6 +68,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
    * [[Pre-class: Install Anaconda]]
 * [[Class Session 21: Python data types and data structures]]
 * [[Class Session 22: Python control flow]]
+* [[Class Session 23: Numpy and matplotlib]]
 
 
 
