@@ -8,7 +8,7 @@
 ## Slides and other materials
 
 * [Notebook for NumPy practice](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/23_py_numpy_practice.ipynb)
-
+* [Completed notebook for NumPy] (https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/23_py_numpy_complete.ipynb)
 * [Working with image data in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/image_analysis_example.ipynb)
 
 
