@@ -14,10 +14,12 @@
 * Packages
   * [scikit-image](https://scikit-image.org/)
 
-* [chesterdog.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/chesterdog.jpg) -- a good boy.
+* Images
 
-* [yeast_colonies.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/yeast_colonies.jpg) -- scanned images of yeast colonies.
-
+  * [chesterdog.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/chesterdog.jpg) -- a good boy.
+  * [yeast_colonies.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/yeast_colonies.jpg) -- scanned images of yeast colonies.
+  * [example-easy-plate.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/example-easy-plate.jpg) -- a scanned images of yeast colonies in a 12 x 8 grid. Well behaved colony images, easy to segment.
+  * [example-mixed-plate.jpg](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/example-mixed-plate.jpg) -- a scanned images of yeast colonies in a 12 x 8 grid. A mix of easy and hard to segment colonies.
 
 ## Readings
 
