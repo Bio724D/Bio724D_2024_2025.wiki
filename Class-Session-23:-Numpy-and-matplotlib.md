@@ -7,8 +7,7 @@
 
 ## Slides and other materials
 
-* [Working with image data in Python](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/image_analysis_example.ipynb)
-* [Numpy and Matplotlib live coding template](https://github.com/Bio724D/Bio724D_2023_2024/blob/main/python_notebooks/numpy-matplotlib-code.ipynb)
+* [Working with image data in Python](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/image_analysis_example.ipynb)
 
 ## Data and packages used in examples
 
