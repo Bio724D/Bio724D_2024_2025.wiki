@@ -15,13 +15,12 @@
 
 * Packages
   * [scikit-image](https://scikit-image.org/)
-  * [seaborn]()
+  * [seaborn](https://seaborn.pydata.org/index.html)
 
 * Images
-
+    * [titan_cell_expt_images.zip](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/titan_cell_expt_images.zip)
 
 ## Readings
-
 
 * [Pandas Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
 * [Pandas: Getting started tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html)
