@@ -23,14 +23,19 @@
 ## Readings
 
 
-* [Numpy: The absolute basics for beginners](https://numpy.org/doc/stable/user/absolute_beginners.html)
-* [Matplotlib: Quickstart guide](https://matplotlib.org/stable/users/explain/quick_start.html#quick-start)
+* [Pandas Cheat Sheet](https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf)
+* [Pandas: Getting started tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html)
+* Pandas User Guide
+  * [Merge, Join, Concatenate, and Compare](https://pandas.pydata.org/pandas-docs/stable/user_guide/merging.html)
+  * [Reshaping and Pivoting](https://pandas.pydata.org/pandas-docs/stable/user_guide/reshaping.html)
+  * [Groupby: Split-apply-combine](https://pandas.pydata.org/pandas-docs/stable/user_guide/groupby.html)
 
+* [An introduction to Seaborn](https://seaborn.pydata.org/tutorial/introduction.html)
 
 
 
 
 ## Problem Set
 
-* [Problem Set 23](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_23.ipynb), due 31 March 2025
+* [Problem Set 24](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_24.ipynb), due 07 April 2025
   * Submit your Jupyter notebook via your Github repo (`.ipynb`)
