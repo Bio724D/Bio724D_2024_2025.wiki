@@ -15,13 +15,11 @@
 ## Data and packages used in examples
 
 * [countries.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/countries.csv)
-
+* [titan_cell_expt_images.zip](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/titan_cell_expt_images.zip)
 * Packages
   * [scikit-image](https://scikit-image.org/)
   * [seaborn](https://seaborn.pydata.org/index.html)
 
-* Images
-    * [titan_cell_expt_images.zip](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/titan_cell_expt_images.zip)
 
 ## Readings
 
