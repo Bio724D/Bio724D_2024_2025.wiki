@@ -14,6 +14,8 @@
 
 ## Data and packages used in examples
 
+* [countries.csv](https://github.com/Bio724D/Bio724D_2024_2025/raw/main/data/countries.csv)
+
 * Packages
   * [scikit-image](https://scikit-image.org/)
   * [seaborn](https://seaborn.pydata.org/index.html)
