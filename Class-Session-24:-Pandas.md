@@ -7,7 +7,7 @@
 
 ## Slides and other materials
 
-* [Notebook for Pandas practice](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/24_py_pandas_complete.ipynb)
+* [Updated! Notebook for Pandas practice](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/24_py_pandas_complete_2.ipynb)
 * [Pandas example application: Image analysis](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/pandas_image_analysis-titancell.ipynb)
 
 
