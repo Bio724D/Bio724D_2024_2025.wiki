@@ -37,5 +37,8 @@
 
 ## Problem Set
 
-* [Problem Set 24](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_24.ipynb), due 07 April 2025
+* None!
+
+/* * [Problem Set 24](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/docs/problem_set_24.ipynb), due 07 April 2025
   * Submit your Jupyter notebook via your Github repo (`.ipynb`)
+*/
