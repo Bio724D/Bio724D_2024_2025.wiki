@@ -14,7 +14,7 @@
 
 *
 
-*
+* [crypto_diversity_CAC1.fasta](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/crypto_diversity_CAC1.fasta) -- A FASTA file with 387 nucleotide sequences of the gene CAC1 from different strains of Cryptococcus neoformans.
 
 
 
