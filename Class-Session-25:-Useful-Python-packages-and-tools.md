@@ -13,13 +13,13 @@
 
 ## Slides and other materials
 
-* [Notebook for ETE3]([25_py_ETE3_complete.ipynb](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/25_py_ETE3_complete.ipynb)
+* [Notebook for ETE3]([25_py_ETE3_complete.ipynb](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/python_notebooks/25_py_ETE3_complete.ipynb))
 * [Slides: Paul's Python Favorites](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/paul-favorite-python-packages.pdf)
 
 
 ## Data used in examples
 
-* [newick_example.nw]([newick_example.nw](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/newick_example.nw)
+* [newick_example.nw]([newick_example.nw](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/newick_example.nw))
 * [crypto_diversity_CAC1.fasta](https://raw.githubusercontent.com/Bio724D/Bio724D_2024_2025/refs/heads/main/data/crypto_diversity_CAC1.fasta) -- A FASTA file with 387 nucleotide sequences of the gene CAC1 from different strains of Cryptococcus neoformans.
 
 
