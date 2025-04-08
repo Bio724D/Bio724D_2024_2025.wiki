@@ -12,7 +12,7 @@
 
 ## Slides and other materials
 
-* [Some Python Favorites: Paul]()
+* [Slides: Paul's Python Favorites](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/slides/paul-favorite-python-packages.pdf)
 
 
 
