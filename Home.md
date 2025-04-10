@@ -76,6 +76,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 
 #### Final Project: Spring 2025
 * [[Spring 2025: Final Project Description]]
+  * [[Example final projects]]
 
 <!--
 * [[Class Session 06: Advanced data wrangling]]
