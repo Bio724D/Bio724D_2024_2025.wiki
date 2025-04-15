@@ -25,7 +25,7 @@ conda install xonsh snakemake
 conda install matplotlib click scikit-image  jupyterlab
 
 # R-packages
-conda install r-base r-tidyverse  r-quarto
+conda install r-base r-tidyverse  r-quarto r-languageserver radian
 
 ```
 
