@@ -24,7 +24,7 @@ conda install r-base r-tidyverse  r-quarto
 
 # Python-based tools for building pipelines
 conda install xonsh snakemake
-
+```
 
 ## Install Jupyter and Quarto extensions to your VM in VS Code 
 
