@@ -71,6 +71,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/bio724
 * [[Class Session 23: Numpy and matplotlib]]
 * [[Class Session 24: Pandas]]
 * [[Class Session 25: Useful Python packages and tools]]
+* [[Class Session 26: Integrating Python, R, and Unix]]
 
 
 
