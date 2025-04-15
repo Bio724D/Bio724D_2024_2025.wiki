@@ -13,3 +13,15 @@ conda create -n science
 conda activate science
 ```
 
+## Install Python, R, and other tools via Conda
+
+```
+# Python packages
+conda install matplotlib click scikit-image  jupyterlab
+
+# R-packages
+conda install r-base r-tidyverse  r-quarto
+
+# Python-based tools for building pipelines
+conda install xonsh snakemake
+```
