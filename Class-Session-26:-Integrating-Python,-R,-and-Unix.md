@@ -15,18 +15,22 @@ conda activate science
 
 ## Install Python, R, and other tools via Conda
 
+* NOTE: I recommend you do the install in this order -- I ran into some version conflicts otherwise.
+
 ```
+# Python-based tools for building pipelines
+conda install xonsh snakemake
+
 # Python packages
 conda install matplotlib click scikit-image  jupyterlab
 
 # R-packages
 conda install r-base r-tidyverse  r-quarto
 
-# Python-based tools for building pipelines
-conda install xonsh snakemake
 ```
 
-## Install Jupyter and Quarto extensions to your VM in VS Code 
+
+## Install Jupyter, Quarto, and Live Preview (MS) extensions to your VM in VS Code 
 
 
 ## Working with Jupyter remotely via VS Code
