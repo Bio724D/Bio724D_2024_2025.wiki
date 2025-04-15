@@ -30,9 +30,11 @@ conda install r-base r-tidyverse  r-quarto
 ```
 
 
-## Install Jupyter, Quarto, and Live Preview (MS) extensions to your VM in VS Code 
+## Install Jupyter,  extensions to your VM in VS Code 
 
 
 ## Working with Jupyter remotely via VS Code
 
+
+## Install R (REditorSupport), Quarto, and Live Preview (MS) in VS Code
 
