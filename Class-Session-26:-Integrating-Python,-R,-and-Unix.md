@@ -1,6 +1,12 @@
 ## Learning goals
 
+* Idiomatic Python
 * Explore the integration of Python, R, and Unix computing environments
+
+## Reading
+
+* [Refactoring long boolean expressions](https://www.pythonmorsels.com/refactoring-boolean-expressions/)
+
 
 ## Duke supported Virtual Machines
 
